@@ -1,0 +1,45 @@
+h1, h2, h3 {
+    color: darkblue;
+    font-size: 28px;
+    text-align: center;
+}
+
+p {
+    margin-left: 10%;
+    margin-right: 10%;
+    color: black;
+    text-align: justify;
+}
+
+/* Clase destacado */
+.destacado {
+    background-color: yellow;
+    font-style: italic;
+    padding: 10px;
+}
+
+/* ID del título principal */
+#tituloPrincipal {
+    font-size: 2.5em;
+    color: darkblue;
+    border: 1px solid black;
+    text-align: center;
+}
+
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Colorear filas pares */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
